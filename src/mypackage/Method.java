@@ -79,7 +79,7 @@ class Method { //Клас містить реалізації чисельних
 
     }
 
-    static double nchord(double min, double max, double epsilon, double[] polynomCoefficients, int count) { //Заготовка для реалізації методу хорд.
+    static double nchord(double min, double max, double epsilon, double[] polynomCoefficients) { //Заготовка для реалізації методу хорд.
 
 
         double root = 0;
@@ -257,4 +257,5 @@ class Method { //Клас містить реалізації чисельних
 
         return (xn + xc) / 2.0;
     }
+
 }

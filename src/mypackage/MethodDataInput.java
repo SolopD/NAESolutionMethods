@@ -18,7 +18,7 @@ class MethodDataInput //Клас відповідає за відображен�
         System.out.print("6. Іteration method (ітерації)");
         System.out.print(" ");
         System.out.print("0. EXIT");
-        int path = scanner.nextInt();
+        int path = scanner.nextInt() ;
 
         switch (path) {
 
@@ -53,9 +53,9 @@ class MethodDataInput //Клас відповідає за відображен�
 
                 double root1 = 0;
 
-                System.out.print("2. Method of half division (половнинне ділення)");
+                System.out.print("3. Newton method (дотичні)");
 
-                root1 = Method.bisection(min, max, epsilon, polynomCoefficients, count);
+                root1 = Method.newton(min, epsilon, polynomCoefficients);
 
                 System.out.println("Root = " + root1);
 
@@ -65,9 +65,20 @@ class MethodDataInput //Клас відповідає за відображен�
 
                 double root1 = 0;
 
-                System.out.print("2. Method of half division (половнинне ділення)");
+                System.out.print("4. Chord method (хорди)");
 
-                root1 = Method.bisection(min, max, epsilon, polynomCoefficients, count);
+                root1 = Method.nchord (min, max, epsilon, polynomCoefficients);
+
+                System.out.println("Root = " + root1);
+
+            }
+            case 5 -> {
+
+                double root1 = 0;
+
+                System.out.print("5. Chord-Newton method (хорди-дотичні)");
+
+                root1 = Method.chordNewton(min, max, epsilon, polynomCoefficients);
 
                 System.out.println("Root = " + root1);
 
