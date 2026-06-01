@@ -9,29 +9,29 @@ class MethodDataInput //Клас відповідає за відображен�
     static void getMethodData(double min, double max, double epsilon, double[] polynomCoefficients, int count) // Відображає меню методів розв’язання полінома, зчитує вибір користувача та викликає відповідний метод із класу Method.
 
     {
-        System.out.println("Choose path to solution : ");
-        System.out.println("1. Brute force method (переборка)");
-        System.out.println("2. Method of half division (половнинне ділення)");
-        System.out.println("3. Decimal  method (дотичні)");
-        System.out.println("4. Сhord method (хорди)");
-        System.out.println("5. Сhord-decimal method (хорди - дотичні)");
-        System.out.println("6. Іteration method (ітерації)");
-        System.out.println(" ");
-        System.out.println("0. EXIT");
+        System.out.print("Choose path to solution : ");
+        System.out.print("1. Brute force method (переборка)");
+        System.out.print("2. Method of half division (половнинне ділення)");
+        System.out.print("3. Decimal  method (дотичні)");
+        System.out.print("4. Сhord method (хорди)");
+        System.out.print("5. Сhord-decimal method (хорди - дотичні)");
+        System.out.print("6. Іteration method (ітерації)");
+        System.out.print(" ");
+        System.out.print("0. EXIT");
         int path = scanner.nextInt();
 
         switch (path) {
 
             case 0 -> {
 
-                System.exit(0);
+                return;
 
             }
             case 1 -> {
 
                 double root1 = 0;
 
-                System.out.println("1. Brute force method (переборка)");
+                System.out.print("1. Brute force method (переборка)");
 
                 root1 = Method.bruteForce(min, max, epsilon, polynomCoefficients, count);
 
@@ -42,7 +42,7 @@ class MethodDataInput //Клас відповідає за відображен�
 
                 double root1 = 0;
 
-                System.out.println("2. Method of half division (половнинне ділення)");
+                System.out.print("2. Method of half division (половнинне ділення)");
 
                 root1 = Method.bisection(min, max, epsilon, polynomCoefficients, count);
 
@@ -53,7 +53,7 @@ class MethodDataInput //Клас відповідає за відображен�
 
                 double root1 = 0;
 
-                System.out.println("2. Method of half division (половнинне ділення)");
+                System.out.print("2. Method of half division (половнинне ділення)");
 
                 root1 = Method.bisection(min, max, epsilon, polynomCoefficients, count);
 
@@ -65,7 +65,7 @@ class MethodDataInput //Клас відповідає за відображен�
 
                 double root1 = 0;
 
-                System.out.println("2. Method of half division (половнинне ділення)");
+                System.out.print("2. Method of half division (половнинне ділення)");
 
                 root1 = Method.bisection(min, max, epsilon, polynomCoefficients, count);
 
@@ -76,7 +76,7 @@ class MethodDataInput //Клас відповідає за відображен�
 
             default -> {
 
-                System.out.println("Unknown method");
+                System.out.print("Unknown method");
 
             }
         }
